@@ -1,0 +1,21 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  testes:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Testes (100% offline)
+        run: |
+          chmod +x bin/ara543
+          python -m unittest discover -s tests -v
+      - name: Demo determinística e gráfico byte a byte
+        run: |
+          ./bin/ara543 demo
+          ./bin/ara543 analisar exemplo/aniversario-da-lia.json
+          ./bin/ara543 convidados exemplo/convidados.csv
+          ./bin/ara543 grafico /tmp/grafico-543.svg
+          diff assets/grafico.svg /tmp/grafico-543.svg
