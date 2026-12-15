@@ -1,0 +1,195 @@
+{
+  "nome": "Aniversário da Lia — 30 anos",
+  "data": "2026-12-20",
+  "local": "Salão Girassol, Rua das Hortênsias, 120",
+  "orcamento": 8000.0,
+  "convidados": [
+    {
+      "nome": "Ana Beatriz",
+      "status": "confirmado",
+      "acompanhantes": 1,
+      "mesa": ""
+    },
+    {
+      "nome": "Carlos Mota",
+      "status": "confirmado",
+      "acompanhantes": 1,
+      "mesa": ""
+    },
+    {
+      "nome": "Dona Rita",
+      "status": "confirmado",
+      "acompanhantes": 0,
+      "mesa": ""
+    },
+    {
+      "nome": "Felipe Prado",
+      "status": "confirmado",
+      "acompanhantes": 2,
+      "mesa": ""
+    },
+    {
+      "nome": "Gabi Nunes",
+      "status": "confirmado",
+      "acompanhantes": 0,
+      "mesa": ""
+    },
+    {
+      "nome": "Heitor Sales",
+      "status": "confirmado",
+      "acompanhantes": 1,
+      "mesa": ""
+    },
+    {
+      "nome": "Iara Fontoura",
+      "status": "confirmado",
+      "acompanhantes": 0,
+      "mesa": ""
+    },
+    {
+      "nome": "João Pedro",
+      "status": "confirmado",
+      "acompanhantes": 1,
+      "mesa": ""
+    },
+    {
+      "nome": "Karina Leal",
+      "status": "confirmado",
+      "acompanhantes": 0,
+      "mesa": ""
+    },
+    {
+      "nome": "Lucas Vieira",
+      "status": "confirmado",
+      "acompanhantes": 0,
+      "mesa": ""
+    },
+    {
+      "nome": "Marina Duarte",
+      "status": "confirmado",
+      "acompanhantes": 1,
+      "mesa": ""
+    },
+    {
+      "nome": "Otávio Reis",
+      "status": "confirmado",
+      "acompanhantes": 0,
+      "mesa": ""
+    },
+    {
+      "nome": "Paula Mendes",
+      "status": "pendente",
+      "acompanhantes": 1,
+      "mesa": ""
+    },
+    {
+      "nome": "Rafael Costa",
+      "status": "pendente",
+      "acompanhantes": 0,
+      "mesa": ""
+    },
+    {
+      "nome": "Sofia Almeida",
+      "status": "pendente",
+      "acompanhantes": 1,
+      "mesa": ""
+    },
+    {
+      "nome": "Tomás Ribeiro",
+      "status": "pendente",
+      "acompanhantes": 0,
+      "mesa": ""
+    },
+    {
+      "nome": "Úrsula Prado",
+      "status": "recusado",
+      "acompanhantes": 0,
+      "mesa": ""
+    },
+    {
+      "nome": "Vitor Hugo",
+      "status": "recusado",
+      "acompanhantes": 1,
+      "mesa": ""
+    }
+  ],
+  "fornecedores": [
+    {
+      "nome": "Buffet Sabor & Festa",
+      "servico": "buffet completo",
+      "custo": 4200,
+      "pago": 2100,
+      "contrato": true
+    },
+    {
+      "nome": "Doce Encanto",
+      "servico": "bolo e doces",
+      "custo": 650,
+      "pago": 650,
+      "contrato": true
+    },
+    {
+      "nome": "Foto Lume",
+      "servico": "fotografia",
+      "custo": 1800,
+      "pago": 600,
+      "contrato": true
+    },
+    {
+      "nome": "DJ Rafa Som",
+      "servico": "som e iluminação",
+      "custo": 900,
+      "pago": 0,
+      "contrato": false
+    },
+    {
+      "nome": "Flora Decora",
+      "servico": "decoração",
+      "custo": 1100,
+      "pago": 550,
+      "contrato": true
+    }
+  ],
+  "tarefas": [
+    {
+      "titulo": "Fechar o salão",
+      "dias_antes": 60,
+      "feita": true
+    },
+    {
+      "titulo": "Enviar convites",
+      "dias_antes": 30,
+      "feita": true
+    },
+    {
+      "titulo": "Contratar buffet",
+      "dias_antes": 45,
+      "feita": true
+    },
+    {
+      "titulo": "Provar o bolo",
+      "dias_antes": 21,
+      "feita": true
+    },
+    {
+      "titulo": "Montar playlist",
+      "dias_antes": 14,
+      "feita": true
+    },
+    {
+      "titulo": "Confirmar pendentes",
+      "dias_antes": 7,
+      "feita": false
+    },
+    {
+      "titulo": "Imprimir lista de mesas",
+      "dias_antes": 2,
+      "feita": false
+    },
+    {
+      "titulo": "Pagar fornecedores",
+      "dias_antes": 1,
+      "feita": false
+    }
+  ]
+}
